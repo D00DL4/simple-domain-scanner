@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- troca o link abaixo por outro gif se quiser, ou sobe no repo e usa ./banner.gif -->
-<img src="" width="260" alt="banner" />
+
 
 <br>
 
